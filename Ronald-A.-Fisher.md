@@ -1,1 +1,1 @@
-Es una [[personalidad]]
+Es una [[personalidad|Personalidades]]
