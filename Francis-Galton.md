@@ -1,2 +1,2 @@
-Es una [[Personalidades]]
+Es una [[personalidad|Personalidades]]
 ***
