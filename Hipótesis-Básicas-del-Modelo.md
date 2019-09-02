@@ -1,4 +1,4 @@
-Sean $u_{ij}$ las [[perturbaciones|Perturbación]].
+Sean $u_{ij}$ las [[perturbaciones|Perturbación]] en un [[Análisis de la varianza]].
 
 Entonces las Suposiciones son las cuatro siguientes:
 
